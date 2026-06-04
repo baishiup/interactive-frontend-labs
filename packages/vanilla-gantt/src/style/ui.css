@@ -1,0 +1,24 @@
+.vfg-gantt-container {
+  width: 100%;
+  height: 640px;
+  min-height: 520px;
+}
+
+.vfg-gantt-wrapper,
+.vfg-gantt-canvas-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.vfg-gantt-wrapper {
+  overflow: hidden;
+  background: #fff;
+}
+
+.vfg-gantt-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+}

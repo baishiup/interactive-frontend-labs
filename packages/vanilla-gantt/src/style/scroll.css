@@ -1,0 +1,41 @@
+.vfg-gantt-scroll-vertical {
+  position: absolute;
+  top: 80px;
+  right: 0;
+  bottom: 12px;
+  width: 12px;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.vfg-gantt-scroll-vertical-inner {
+  width: 1px;
+}
+
+.vfg-gantt-scroll-horizontal {
+  position: absolute;
+  right: 12px;
+  bottom: 0;
+  left: 270px;
+  height: 12px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.vfg-gantt-scroll-horizontal-inner {
+  height: 1px;
+}
+
+.vfg-gantt-scroll-vertical::-webkit-scrollbar,
+.vfg-gantt-scroll-horizontal::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.vfg-gantt-scroll-vertical::-webkit-scrollbar-thumb,
+.vfg-gantt-scroll-horizontal::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: #cbd5e1;
+  background-clip: content-box;
+}

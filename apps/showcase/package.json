@@ -1,0 +1,29 @@
+{
+  "name": "@frontend-labs/showcase",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@frontend-labs/quill-extensions": "workspace:*",
+    "@frontend-labs/shared-demo-data": "workspace:*",
+    "@frontend-labs/vanilla-gantt": "workspace:*",
+    "@frontend-labs/vanilla-outliner": "workspace:*",
+    "antd": "^6.4.3",
+    "quill": "^2.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-photo-view": "^1.2.7"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.7"
+  }
+}

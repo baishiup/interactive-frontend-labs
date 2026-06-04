@@ -1,0 +1,11 @@
+.ql-highlight-keywords-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ql-highlight-keywords-marker {
+  position: absolute;
+  border-radius: 2px;
+  background: rgb(34 197 94 / 28%);
+}

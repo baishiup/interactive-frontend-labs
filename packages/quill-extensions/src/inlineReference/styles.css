@@ -1,0 +1,78 @@
+.ql-inline-reference {
+  display: inline-flex;
+  align-items: center;
+  max-width: 240px;
+  margin: 0 2px;
+  padding: 1px 7px;
+  border: 1px solid #bfdbfe;
+  border-radius: 5px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  cursor: pointer;
+  font-size: 0.92em;
+  font-weight: 700;
+  vertical-align: baseline;
+}
+
+.ql-inline-reference-container {
+  position: relative;
+}
+
+.ql-inline-reference-menu {
+  position: absolute;
+  z-index: 20;
+  width: min(320px, calc(100% - 24px));
+  overflow: hidden;
+  border: 1px solid #d8deea;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 18px 42px rgb(15 23 42 / 18%);
+}
+
+.ql-inline-reference-option {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 0;
+  border-bottom: 1px solid #eef1f6;
+  background: #fff;
+  color: #111827;
+  cursor: pointer;
+  text-align: left;
+}
+
+.ql-inline-reference-option:last-child {
+  border-bottom: 0;
+}
+
+.ql-inline-reference-option:hover,
+.ql-inline-reference-option.is-active {
+  background: #eff6ff;
+}
+
+.ql-inline-reference-option-title {
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ql-inline-reference-option-meta {
+  overflow: hidden;
+  color: #667085;
+  font-size: 11px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ql-inline-reference-empty {
+  padding: 11px 12px;
+  color: #667085;
+  font-size: 12px;
+  line-height: 1.4;
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@frontend-labs/shared-demo-data",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json --noEmit",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@frontend-labs/quill-extensions": "workspace:*",
+    "@frontend-labs/vanilla-gantt": "workspace:*",
+    "@frontend-labs/vanilla-outliner": "workspace:*"
+  }
+}

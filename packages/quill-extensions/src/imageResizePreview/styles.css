@@ -1,0 +1,20 @@
+.ql-image-resize-preview {
+  position: relative;
+}
+
+.ql-image-focused {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.ql-image-resize-handle {
+  position: absolute;
+  z-index: 4;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #2563eb;
+  box-shadow: 0 4px 12px rgb(37 99 235 / 32%);
+  cursor: nwse-resize;
+}
