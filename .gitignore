@@ -3,3 +3,4 @@ dist/
 .npm-cache/
 artifacts/
 .DS_Store
+.vercel
